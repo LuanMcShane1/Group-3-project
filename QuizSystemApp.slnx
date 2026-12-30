@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/QuizSystemApp/QuizSystemApp.csproj" />
+  <Project Path="tests/QuizSystemApp.Tests/QuizSystemApp.Tests.csproj" />
+</Solution>
